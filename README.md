@@ -13,8 +13,8 @@ Edit `packages` or `locations` in the corresponding file to try different data.
 Use Python 3.11 or later from the repository root. The scripts use the standard library.
 
 ```sh
-python question1.py
-python question2.py
+python -X utf8 question1.py
+python -X utf8 question2.py
 ```
 
 ## Sample output
@@ -28,3 +28,7 @@ Average delivery time: 5.00 days
 Highest dissolved oxygen: North Park (8.5)
 Average pH: 6.78
 ```
+
+## Python launcher
+
+Run commands in the extracted project folder. The examples use `python` for Python 3.11 or later. If needed, substitute `python3` on Linux or macOS, or `py -3` on Windows. Use `-X utf8` when redirecting Unicode output to a file.
